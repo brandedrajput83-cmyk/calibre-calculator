@@ -1,0 +1,6 @@
+{
+  "name": "Calibre",
+  "description": "A precision standard, scientific, and programmer calculator with live expression evaluation, unit conversion, and calculation tape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
