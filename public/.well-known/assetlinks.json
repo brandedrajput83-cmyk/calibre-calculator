@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.vercel.calibre_calculator.twa",
+    "sha256_cert_fingerprints": ["A6:9C:6F:50:78:00:35:72:E3:D1:3B:2D:29:9F:C7:58:A7:52:29:5D:02:35:CA:B7:57:E4:15:1E:68:37:76:1C"]
+  }
+}]
