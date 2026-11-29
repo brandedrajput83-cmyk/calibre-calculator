@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="keyWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="keyOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-Bleed Safe Background (#0f172a) -->
+  <rect x="0" y="0" width="512" height="512" fill="#0f172a" />
+
+  <!-- Centered Emblem inside 70% Safe Zone (margin ~76px on all sides) -->
+  <g transform="translate(76, 76) scale(0.703125)">
+    <rect x="16" y="16" width="480" height="480" rx="96" fill="#1e293b" stroke="#334155" stroke-width="10" />
+    <rect x="76" y="76" width="360" height="96" rx="22" fill="#020617" stroke="#334155" stroke-width="5" />
+    <rect x="104" y="108" width="132" height="14" rx="7" fill="#475569" />
+    <rect x="276" y="102" width="130" height="44" rx="10" fill="#f8fafc" />
+
+    <!-- Row 1 -->
+    <rect x="76" y="200" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+    <rect x="204" y="200" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+    <rect x="332" y="200" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+
+    <!-- Row 2 -->
+    <rect x="76" y="292" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+    <rect x="204" y="292" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+    <rect x="332" y="292" width="104" height="164" rx="22" fill="url(#keyOrange)" />
+
+    <!-- Row 3 -->
+    <rect x="76" y="384" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+    <rect x="204" y="384" width="104" height="72" rx="18" fill="url(#keyWhite)" />
+
+    <!-- Equals Symbol -->
+    <rect x="360" y="356" width="48" height="11" rx="5.5" fill="#ffffff" />
+    <rect x="360" y="383" width="48" height="11" rx="5.5" fill="#ffffff" />
+  </g>
+</svg>

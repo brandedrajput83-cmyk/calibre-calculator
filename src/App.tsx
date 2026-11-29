@@ -7,6 +7,8 @@ import { ProgrammerCalculator } from './components/ProgrammerCalculator';
 import { UnitConverter } from './components/UnitConverter';
 import { TapePanel } from './components/TapePanel';
 import { ShortcutsModal } from './components/ShortcutsModal';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { OfflineIndicator } from './components/OfflineIndicator';
 
 const STORAGE_KEYS = {
   THEME: 'calibre_theme',
@@ -298,6 +300,7 @@ export default function App() {
               </h1>
 
               <div className="flex items-center gap-1.5 shrink-0">
+                <PWAInstallButton />
                 <button
                   type="button"
                   onClick={() => setMobileTapeOpen(true)}
@@ -400,6 +403,7 @@ export default function App() {
       )}
 
       <ShortcutsModal open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
+      <OfflineIndicator />
     </div>
   );
 }
